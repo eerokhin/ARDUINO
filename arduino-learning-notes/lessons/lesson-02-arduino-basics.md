@@ -48,6 +48,8 @@
 
 Например, Arduino Uno имеет цифровые пины D0–D13.
 
+<img width="723" height="572" alt="image" src="https://github.com/user-attachments/assets/94b310ba-0d4a-423e-8315-abbdfc65689b" />
+
 ### Типы пинов
 
 - `Digital Input` — считывание цифрового сигнала.
