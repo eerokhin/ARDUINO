@@ -215,9 +215,7 @@ void loop() {
 
 Одна из основных формул электротехники:
 
-\[
-I = \frac{U}{R}
-\]
+<img width="73" height="52" alt="image" src="https://github.com/user-attachments/assets/33109624-efab-4bb7-8de6-29fe7e87f0ce" />
 
 Где:
 
